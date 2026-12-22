@@ -1,5 +1,3 @@
-import os
-
 DISCOUNT_FROM = 5000
 DISCOUNT_PERCENT = 5
 
